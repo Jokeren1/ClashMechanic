@@ -1,0 +1,8 @@
+Things needed: 
+    Different skills for chacracters that randomly generates two out of 3 (Characters, maybe have a set of characters but a small amount)
+        Each skills having different rates of showing up (Skill 1:  , Skill 2:  , Skill 3: )
+    Clashing mechanic, and Sanity
+        More clashing you win per clash, more sanity gained, but sanity loss is the same
+    Different enemies, with different skills (Mainly bosses, check Limbus for them)
+    Updating coin flip chances depending on sanity
+    
