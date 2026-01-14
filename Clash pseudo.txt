@@ -1,8 +1,32 @@
 Things needed: 
     Different skills for chacracters that randomly generates two out of 3 (Characters, maybe have a set of characters but a small amount)
         Each skills having different rates of showing up (Skill 1:  , Skill 2:  , Skill 3: )
+            Whether it is enemy's or character's have different clash power, alongside how if landing heads on the coin, you get added power
+                Whoever has the highest power by the end of the clash wins the clash.
     Clashing mechanic, and Sanity
-        More clashing you win per clash, more sanity gained, but sanity loss is the same
+        More clashing you win per clash, more sanity gained, but sanity loss is the same (Base Value is 10)
+            Sanity gain is base Value is 10, raised by 20% per Clash count after 1
     Different enemies, with different skills (Mainly bosses, check Limbus for them)
     Updating coin flip chances depending on sanity
-    
+
+Characters:
+
+Bosses:
+
+
+When starting the fight, start off with 0 sanity, so the coin flip chance is 50/50
+    Out of the certain skill pool for the character, generate two options for the player to be able to use
+    Generate one skill that the enemy will be using and show the starting power and how much each heads would add to the final power (show the same thing for player)
+        Once chosen, the clash will start
+            If there are multiple coins, keep clashing until one side runs out of coins
+                For example, if both sides has 3 coins, and the player won the first clash, the enemy now has 2 coins and continue the clash with player having 3 coins and
+                the enemy having 2. Repeat until one side runs out of coins. If the power for both sides is the same, clash count goes up by 1, but no one loses a coin.
+            State what happens every clash, stating how many heads you landed, if you or the enemy lost a coin, and the clash count.
+            Repeat until one side runs out of coins, and if so, take damage regarding how much the final power was
+        Once the clash is over, state whether you won the clash or not
+            If clash won, gain sanity based on the clash count, higher clash count means more sanity gained, less clash count means less sanity gained.
+                Update coin flip chance depending on how much sanity you're at
+                    If at 15 sanity, the coin flip chance would become 65/35, and vice versa, max sanity is +45/-45 so the max coin flip chance would be either 95/5 or 5/95.
+            If clash lost, lose a static amount of sanity, no matter the clash count.
+    Repeat until one side dies
+    Once character or enemy dies, state whether they won or lost, and show option to change characters, or boss, or just quit the game in general.
